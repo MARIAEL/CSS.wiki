@@ -8,3 +8,5 @@
 
 [SELECTOR DE CLASE](https://github.com/MARIAEL/CSS/wiki/5.--SELECTOR-DE-CLASE.)  
 
+[SELECTOR DE IDENTIDAD](https://github.com/MARIAEL/CSS/wiki/6.--SELECTOR-DE-IDENTIDAD)  
+
