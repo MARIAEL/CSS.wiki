@@ -1,1 +1,2 @@
-Welcome to the CSS wiki!
+[ESTUCTURA INICIAL](https://github.com/MARIAEL/CSS/wiki/1.--ESTRUCTURA-INICIAL)  
+
