@@ -41,3 +41,11 @@ Establece algunas o todas las propiedades de todos los bordes de los elementos
 Y en el navegador veríamos:  
 
 ![](http://grabilla.com/05b11-eef9ee31-e77b-400f-85df-bc508753de0d.png)
+
+Esta es la forma más sencilla de definir un borde:  
+```html
+border: 2px dashed green;
+```
+Hay que definir siempre primero el tamaño, después el tipo de borde y por último el color.  
+
+
