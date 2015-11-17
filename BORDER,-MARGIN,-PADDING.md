@@ -48,4 +48,9 @@ border: 2px dashed green;
 ```
 Hay que definir siempre primero el tamaño, después el tipo de borde y por último el color.  
 
-
+Sería lo mismo que poner  
+```html
+border-width:1px;
+		border-style: groove;
+		border-color:red;
+```
