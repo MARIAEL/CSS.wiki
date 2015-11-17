@@ -51,7 +51,7 @@ Es importante el orden cuando se usa la forma abreviada.
 
 Sería lo mismo que poner  
 ```html
-                border-width:1px;
+   		border-width:1px;
 		border-style: groove;
 		border-color:red;
 ```
