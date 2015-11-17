@@ -56,4 +56,7 @@ Sería lo mismo que poner
 		border-color:red;
 ```
 
+![](http://grabilla.com/05b11-9e6cf009-bcb1-402f-8881-ae6089389df8.png)
+
+
 [MAS INFO](http://librosweb.es/referencia/css/border-style.html)
