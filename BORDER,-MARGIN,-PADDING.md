@@ -55,3 +55,5 @@ Sería lo mismo que poner
 		border-style: groove;
 		border-color:red;
 ```
+
+[MAS INFO](http://librosweb.es/referencia/css/border-style.html)
