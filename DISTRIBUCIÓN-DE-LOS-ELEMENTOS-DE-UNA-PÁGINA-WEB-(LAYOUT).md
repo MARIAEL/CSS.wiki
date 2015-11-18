@@ -5,3 +5,53 @@ Pondremos (div#id) en una estructura básica html y definimos la id del contened
 ```html
 <div id="wrapper"></div>
 ```
+
+El primer paso sería crear el código básico de los contenidos:  
+
+```html
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Layout</title>
+</head>
+<body>
+<!--contenedor principal:start-->
+<div id="wrapper">
+
+		<!--header:start-->
+		<div id="header">
+		cabecera	
+		</div>	
+		<!--header:end-->	
+		
+		
+		<!--navigation:start-->	
+		<div id="navigation">
+		navegacion	
+		</div>	
+		<!--navigation:end-->	
+		
+		<!--menu:start-->	
+		<div id="menu">
+		menu	
+		</div>	
+		<!--menu:end-->	
+		
+		<!--content:start-->	
+		<div id="content">
+		content	
+		</div>	
+		<!--content:end-->	
+		
+		<!--footer:start-->	
+		<div id="footer">
+		footer	
+		</div>	
+		<!--footer:end-->	
+
+</div>
+<!--contenedor principal:end-->	
+</body>
+</html>
+```
