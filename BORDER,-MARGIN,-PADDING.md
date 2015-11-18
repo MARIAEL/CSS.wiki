@@ -3,7 +3,7 @@
 
 **Padding** es el espacio que hay entre el contenido y el **border**.  
 
-#BORDER  
+##Border    
 
 Establece algunas o todas las propiedades de todos los bordes de los elementos
 
