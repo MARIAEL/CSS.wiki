@@ -87,3 +87,39 @@ El **wrapper**
 
 Ponemos *auto* al definir los valores del margin para que nos adapte automáticamente los márgenes de la derecha y de la izquierda  
 
+Lo mismo haremos con **navigation** **menu** **content** **footer**  
+
+```html
+			
+			#header{
+				background-color:#CA7FCC;
+				width:900px;
+				height:50px;
+			}			
+			#navigation{
+				background-color:#a2a2a2;
+				width:900px;
+				height:50px;
+			}			
+			#menu{
+				background-color:#333333;
+				width:200px;
+				height:624px;
+				float:left;
+			}			
+			#content{
+				background-color:#d2d0d2;
+				width:900px;
+				height:624px;
+			}			
+			#footer{
+				background-color:#CA7FCC;
+				width:900px;
+				height:50px;
+			}
+			
+```
+
+Queda algo parecido a esto:  
+
+![](http://grabilla.com/05b12-67f2951d-b488-40d0-9c41-66996dc51aa7.png)
