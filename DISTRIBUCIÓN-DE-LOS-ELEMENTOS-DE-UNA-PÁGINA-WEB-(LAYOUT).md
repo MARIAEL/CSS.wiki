@@ -124,5 +124,5 @@ Queda algo parecido a esto:
 
 ![](http://grabilla.com/05b12-67f2951d-b488-40d0-9c41-66996dc51aa7.png)  
 
-Para que **menú** y **content** queden al mismo nivel, hemos usado float:left;  
+Para que **menú** y **content** queden al mismo nivel, hemos usado (float:left;)  
 
