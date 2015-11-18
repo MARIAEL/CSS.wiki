@@ -81,8 +81,8 @@ El **wrapper**
 			#wrapper{
 				background-color:#FFFFFF;
 				margin:60px auto;
-				width:900px;		
-		
+				width:900px;  
+                                }		
 ```  
 
 Ponemos *auto* al definir los valores del margin para que nos adapte automáticamente los márgenes de la derecha y de la izquierda  
