@@ -55,3 +55,15 @@ El primer paso sería crear el código básico de los contenidos:
 </body>
 </html>
 ```
+
+A continuación vamos a definir los estilos del **body**  
+
+```html
+
+			body{
+				background-color:#FFF2D2;
+				color:#000000;
+				font-family: "Trebuchet MS",Arial,"Times New Roman";
+				font-size:1.5em;
+			}
+```
