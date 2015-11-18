@@ -21,14 +21,14 @@ El primer paso sería crear el código básico de los contenidos:
 
 		<!--header:start-->
 		<div id="header">
-		cabecera	
+		header	
 		</div>	
 		<!--header:end-->	
 		
 		
 		<!--navigation:start-->	
 		<div id="navigation">
-		navegacion	
+		navigation	
 		</div>	
 		<!--navigation:end-->	
 		
