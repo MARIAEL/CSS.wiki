@@ -126,3 +126,72 @@ Queda algo parecido a esto:
 
 Para que **menú** y **content** queden al mismo nivel, hemos usado (float:left;)  
 
+##Ejercicio de float  
+
+```html
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<title>Float</title>
+	<style>
+			body{
+				background-color:#FFEFB8;
+				}
+			
+			#container{
+				margin:60px auto;
+				width:900px;
+				}
+			#izquierda{
+				background-color:red;
+				width:268px;
+				height:268px;
+				float:left;
+				margin-top: 10px;
+				margin-right: 10px;
+				margin-bottom: 10px;
+				margin-left: 10px;
+				border: 1px solid black;
+				padding:5px;
+			}
+			#centro{
+				background-color:green;
+				width:268px;
+				height:268px;
+				float:left;
+				margin-top: 10px;
+				margin-right: 10px;
+				margin-bottom: 10px;
+				margin-left: 10px;
+				border: 1px solid black;
+				padding:5px;
+			}
+			#derecha{
+				background-color:blue;
+				width:268px;
+				height:268px;
+				float:left;
+				margin-top: 10px;
+				margin-right: 10px;
+				margin-bottom: 10px;
+				margin-left: 10px;
+				border: 1px solid black;
+				padding:5px;
+			}
+		
+	</style>
+	
+</head>
+<body>
+	<div id="container">
+		<div id="izquierda">a</div>
+		<div id="centro">b</div>
+		<div id="derecha">c</div>
+	</div>
+</body>
+</html>
+```  
+Se verá  
+
+![](http://grabilla.com/05b12-4a37444a-b605-4182-9818-7f7eb853650a.png)
