@@ -69,8 +69,6 @@ A continuación vamos a definir los estilos del **body**
 				font-family: "Trebuchet MS",Arial,"Times New Roman";
 				font-size:1.5em;
 			}
-			
-			
 		</style>
 </head>
 ```
