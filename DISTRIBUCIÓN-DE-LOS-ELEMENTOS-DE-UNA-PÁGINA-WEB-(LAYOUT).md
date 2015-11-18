@@ -87,7 +87,7 @@ El **wrapper**
 
 Ponemos *auto* al definir los valores del margin para que nos adapte automáticamente los márgenes de la derecha y de la izquierda  
 
-Lo mismo haremos con **navigation** **menu** **content** **footer**  
+Lo mismo haremos con **navigation**, **menu**, **content**, **footer**  
 
 ```html
 			
@@ -122,4 +122,7 @@ Lo mismo haremos con **navigation** **menu** **content** **footer**
 
 Queda algo parecido a esto:  
 
-![](http://grabilla.com/05b12-67f2951d-b488-40d0-9c41-66996dc51aa7.png)
+![](http://grabilla.com/05b12-67f2951d-b488-40d0-9c41-66996dc51aa7.png)  
+
+Para que **menú** y **content** queden al mismo nivel, hemos usado float:left;  
+
