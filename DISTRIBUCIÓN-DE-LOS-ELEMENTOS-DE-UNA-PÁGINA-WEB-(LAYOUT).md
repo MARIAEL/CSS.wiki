@@ -59,11 +59,18 @@ El primer paso sería crear el código básico de los contenidos:
 A continuación vamos a definir los estilos del **body**  
 
 ```html
-
+<head>
+	<meta charset="UTF-8">
+	<title>Layout</title>
+		<style>
 			body{
 				background-color:#FFF2D2;
 				color:#000000;
 				font-family: "Trebuchet MS",Arial,"Times New Roman";
 				font-size:1.5em;
 			}
+			
+			
+		</style>
+</head>
 ```
