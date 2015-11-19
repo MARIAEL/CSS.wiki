@@ -6,5 +6,5 @@
 
 1. [AÑADIR CSS A NUESTROS FICHEROS](https://github.com/MARIAEL/CSS/wiki/4.--A%C3%91ADIR-CSS-A-NUESTROS-FICHEROS)  
 
-1. [SELECTORES](https://github.com/MARIAEL/CSS/wiki/5.--SELECTOR-DE-CLASE.)  
+1. [SELECTORES](https://github.com/MARIAEL/CSS/wiki/5.--SELECTORES.)  
 
