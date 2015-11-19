@@ -8,4 +8,4 @@
 
 1. [SELECTORES](https://github.com/MARIAEL/CSS/wiki/5.--SELECTORES.)  
 
-1. [PADDING, BORDER, MARGIN](https://github.com/MARIAEL/CSS/wiki/6.BORDER,-MARGIN,-PADDING-(boxmodel))
+1. [PADDING, BORDER, MARGIN](https://github.com/MARIAEL/CSS/wiki/6.-PADDING,BORDER,-MARGIN-(boxmodel))
